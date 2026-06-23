@@ -17,3 +17,12 @@ git status
 git diff
 git add apresentacao.txt
 git commit -m "Adiciona dicas para calouros"
+
+--
+git branch melhoria-texto
+git branch
+git switch melhoria-texto
+Mensagem final:
+Aproveite a faculdade, participe das atividades e mantenha seus arquivos organizados.
+git add apresentacao.txt
+git commit -m "Adiciona mensagem final ao guia"
