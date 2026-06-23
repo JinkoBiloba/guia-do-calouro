@@ -1,0 +1,9 @@
+Guia do Calouro
+Nome: José Victor Costa Guimarães Gama
+Curso: Engenharia de Software
+Objetivo: Organizar informacoes uteis para estudantes iniciantes.
+--
+git status
+git add apresentacao.txt
+git status
+git commit -m "Cria arquivo de apresentacao"
