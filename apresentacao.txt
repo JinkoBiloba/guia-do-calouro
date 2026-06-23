@@ -7,3 +7,13 @@ git status
 git add apresentacao.txt
 git status
 git commit -m "Cria arquivo de apresentacao"
+
+
+Dicas:
+1. Organize seus horarios de estudo.
+2. Tire duvidas com professores e colegas.
+3. Faca copias de seguranca dos seus trabalhos.
+git status
+git diff
+git add apresentacao.txt
+git commit -m "Adiciona dicas para calouros"
